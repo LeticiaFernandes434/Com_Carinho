@@ -1,0 +1,164 @@
+body {
+
+    overflow-x: hidden;
+     margin: 0 auto;
+    padding: 0 auto ;
+    background-color: #fff5f5 ;
+    font-family: Arial, sans-serif ;
+}
+   
+
+.container {
+
+    max-width: 500px ;
+    width: 100% ;
+    margin : 0 auto ;
+    text-align: center ;
+    display: flex ;
+    flex-direction: column ;
+    align-items: center ;
+    justify-content: center ;
+    height: 100vh ;
+    padding-top: 50px ;    
+}
+
+.logo {
+ 
+    height: 320px ;
+    margin-bottom: 10px ;
+
+}
+
+.pinicio {
+    font-size: 20px ;
+    margin-bottom: 30px ;
+    margin-top: 0px;
+}
+ 
+.Botão {
+    background-color: #421050 ;
+    color: white ;
+    border-radius: 20px ;
+    padding: 20px 40px ;
+    text-decoration: none ;
+    transition: 0.5s;
+    font-size: 18px ;
+
+}
+
+.minha-navbar {
+    background-color: #421050 !important;
+}
+.nav-link {
+    color: white !important;
+}
+.meu-menu {
+    background-color: #7ea68a !important;
+    
+
+}
+.nav-link:hover  {
+    color: #fff5f5 !important;
+}
+
+.phome {
+    justify-content: left ;
+    text-align: left ;
+
+}
+
+.phome2 {
+    justify-content: right ;
+    text-align: right ;
+}
+
+ .img-home {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+        
+    }
+
+    .h1home {
+        padding: 0px;
+        margin-bottom: 0%;
+        margin-top: 0%;
+        justify-content: center;
+        align-items: center ;
+        text-align: center ;
+    }
+
+    .meu-botao {
+        background-color: #421050 !important;
+        color: white !important;
+        border: none !important;
+        margin-top: 40px ;
+    }
+
+    .dropdown-menu {
+        background-color: #7ea68a !important;
+    }
+
+    .logo-nav {
+        width: 70px ;
+        height: auto ;
+    }
+
+@media (max-width: 600px) {
+
+    .logo {
+    margin-bottom: 0px ;
+    }
+    
+
+    h1 {
+        font-size: 24px ;
+    }
+
+    .pinicio {
+        font-size: 25px ;
+    }
+
+    .Botão {
+        padding: 15px 35px ;
+        font-size: 16px ;
+    }
+
+    .container {
+        max-width: 300px;
+        width: 100% ;
+        margin : 0 auto ;
+
+    }
+
+    .phome {
+        padding: 0px;
+    }
+
+    
+    .phome, 
+    .phome2 {
+        text-align: center;
+    }
+
+    .p-3 {
+        padding: 1rem !important;
+    }
+
+    .img-fluid {
+        align-items: center ;
+        justify-content: center ;
+        max-width: 100%;
+        height: auto;
+        display: block;
+        margin: auto;
+        
+    }
+
+    .meu-botao {
+         padding: 15px 35px ;
+        font-size: 16px ;
+    }
+    }
+
